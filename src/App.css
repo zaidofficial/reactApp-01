@@ -36,3 +36,17 @@
     transform: rotate(360deg);
   }
 }
+.row {
+  width: 1320px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+.cardItems{
+  flex-basis: 20%;
+  margin: 1%;
+  background: #9ab3b9;
+  height: 100px;
+  border-radius: 10px;
+  text-align: center;
+}
